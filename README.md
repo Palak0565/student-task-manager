@@ -1,6 +1,3 @@
-# student-task-manager
-
-
 # Student Task Manager
 
 ## Project Description
